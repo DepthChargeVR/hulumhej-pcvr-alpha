@@ -7,7 +7,7 @@
 
 **Hurlumhej** brings your [Stash](https://stashapp.cc/) library into a room in SteamVR. Pick a moving preview out of the air, follow a tag to another clip or jump back to a moment you saved.
 
-**[Download the Windows alpha · 18+](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207)** &nbsp; · &nbsp; **[Installation](#installation)** &nbsp; · &nbsp; [Changelog](CHANGELOG.md) &nbsp; · &nbsp; [Watch all 20 demos](DEMOS.md) &nbsp; · &nbsp; [Report a test](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/issues/new?template=alpha-feedback.md)
+**[Download the Windows alpha](https://github.com/DepthChargeVR/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.259)** &nbsp; · &nbsp; **[Installation](#installation)** &nbsp; · &nbsp; [Changelog](CHANGELOG.md) &nbsp; · &nbsp; [Watch all 20 demos](DEMOS.md) &nbsp; · &nbsp; [Report a test](https://github.com/DepthChargeVR/hulumhej-pcvr-alpha/issues/new?template=alpha-feedback.md)
 
 > **Using your own Stash? Enter `xxx` (three lowercase x’s).**  
 > Choose **My Stash** and enter the code in the Hurlumhej PC window. **Demo Stash** opens without a code.
@@ -26,27 +26,29 @@ Jump to [150 moving previews](https://hurlumhej-vr.web.app/#demo-player-live/mir
 
 ## Download the Windows alpha
 
-**Free open alpha · 18+**  
-Download and extract directly with 7-Zip. No invitation or archive password is required. Both packages include an adult sculpture gallery with accessible files.
+**Free open alpha**  
+Download and extract directly with 7-Zip. No invitation or archive password is required. Both editions use the same 14 demo sculptures. The underwater room features reef life and the public Boudoir room omits adult props and art panels. Earlier releases may include adult content.
 
-**[Full · 7.21 GB · 4 parts](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207)**<br>
+**[Full · 6.54 GB · 4 parts](https://github.com/DepthChargeVR/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.259)**<br>
 **Full includes both Demo Stash (249 clips) and My Stash.** Switch between the demo and your own Stash server in the same installation. The libraries stay separate. Allow 25 GB of free space.
 
-**[Slim · 1.19 GB · 1 file](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207)**<br>
+**[Slim · 520 MB · 1 file](https://github.com/DepthChargeVR/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.259)**<br>
 Slim connects to your own Stash server only. Allow 10 GB of free space.
 
-**[Download HH Setup 207 for Windows x64](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/download/v0.1.0-alpha.207/HH-Setup-207.exe)** · 278 KB · unsigned
+**[Download HH Setup 259 for Windows x64](https://github.com/DepthChargeVR/hulumhej-pcvr-alpha/releases/download/v0.1.0-alpha.259/HH-Setup-259.exe)** · 278 KB · unsigned
 
-Setup is a separate download for **Full or Slim**. It installs and verifies the extracted player and offers two optional GPU effects. Use Setup 207 with the matching Alpha 207 archive. Close HH and its launcher before you begin.
+Setup is a separate download for **Full or Slim**. It installs and verifies the extracted player and offers two optional GPU effects. Use Setup 259 with the matching Alpha 259 archive. Close HH and its launcher before you begin.
 
-## What to try in Alpha 207
+## What to try in Alpha 259
 
+- **Depth when you pick up a preview.** Choose Native 3D for held previews. Grab one, then let go. The other previews stay in 2D and MainCube keeps its own 3D setting.
+- **Wrist controls that follow your aim.** Enable wrist context and point at MainCube, then a preview. Look at your wrist to see actions for that target.
 - **Who else have they worked with?** Pick a performer in Warp and open **Co-stars**, even from a solo scene. Pin a tag to narrow the results. **Show in room** turns the matches into moving previews.
 - **Find a moment without scrubbing.** Open **⋯ → Same movie → 4×4** to play 16 parts of one film side by side. Double-click to go full screen and again to return to the grid.
 - **Try a clip without losing your place.** Grab a preview and hold **Try** with the other controller. Release to go back to your film. On a video wall, drop a preview onto a tile when the border turns green to pin it.
 - Check **Settings → Performance** to change GPU decoding or see where rendering time goes. The FPS panel shows which decoder is actually in use.
 
-## 3D and frame generation in Alpha 207
+## 3D and frame generation in Alpha 259
 
 **Full and Slim both include Native 3D.** It converts regular 2D video to stereo in real time. Smooth edge is on by default to reduce flicker along moving outlines. No separate 3D software is required.
 
@@ -60,8 +62,8 @@ Native 3D works without either add-on. The separate Setup tool can add NVIDIA VF
 
 You need 64-bit Windows, an OpenGL 4.5 graphics driver and SteamVR. Select SteamVR under **SteamVR Settings → OpenXR**. You can leave the headset disconnected during setup.
 
-1. **Extract the player.** Use a new folder for Alpha 207. Download [Full or Slim](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207). For Full, put all four parts in one folder and open only `Hurlumhej-Full-207-open.7z.001` in [7-Zip](https://www.7-zip.org/). For Slim, open `Hurlumhej-Slim-207-open.7z`. Extract to an empty folder on a local NTFS drive, e.g. `D:\HH`.
-2. **[Download HH-Setup-207.exe](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/download/v0.1.0-alpha.207/HH-Setup-207.exe)** and open it. Click **Browse** and choose the extracted **Hulumhej Alpha** folder containing `Start HH.cmd`. You can keep Setup in Downloads.
+1. **Extract the player.** Use a new folder for Alpha 259. Download [Full or Slim](https://github.com/DepthChargeVR/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.259). For Full, put all four parts in one folder and open only `Hurlumhej-Full-259-open.7z.001` in [7-Zip](https://www.7-zip.org/). For Slim, open `Hurlumhej-Slim-259-open.7z`. Extract to an empty folder on a local NTFS drive, e.g. `D:\HH`.
+2. **[Download HH-Setup-259.exe](https://github.com/DepthChargeVR/hulumhej-pcvr-alpha/releases/download/v0.1.0-alpha.259/HH-Setup-259.exe)** and open it. Click **Browse** and choose the extracted **Hulumhej Alpha** folder containing `Start HH.cmd`. You can keep Setup in Downloads.
 3. **Click Install and verify.** On a fresh copy, Setup runs `Install HH.cmd` and waits for `HULUMHEJ_INSTALL_PASS`, then runs `Verify HH.cmd`. An installed copy goes straight to verification. Look for **`HH_ALPHA_CHECK_PASS`**. For a warning or failure, read the message, address the issue and click **Verify again**.
 4. **Choose a library.** For **Demo Stash** in Full, no configuration is needed. For **My Stash** in either edition, start your Stash server. Click **Configure My Stash** and enter its base URL. Close the configuration window when finished. If you have already configured your server, keep your settings.
 5. **Optional** — Install either GPU effect below while HH is closed. You can also add them later.
@@ -80,14 +82,14 @@ My Stash starts read-only. Enabling writes can change ratings, play history and 
 
 Setup checks each optional download against its expected SHA-256 and tests synthetic frames before enabling the effect. Real playback still needs a headset test.
 
-**Installer SHA-256** for `HH-Setup-207.exe` (unsigned)  
-`0d96749198ecbe802b0b9989b65ca008b4ce67fb113b56fef05f045bb365aaa7`
+**Installer SHA-256** for `HH-Setup-259.exe` (unsigned)  
+`03461c472ec35f8cd3ace7c0592022120c86a91cd6cc7302406afcf8a67d55cf`
 
 ### Can you get from a preview to playback?
 
 I’ve tested mainly on a Steam Frame and an RTX 4080. I’d love to hear how other setups handle pointing with either hand, pausing and switching clips. If setup is where you get stuck, that’s useful feedback too.
 
-[**First headset test**](TESTING.md) &nbsp; · &nbsp; [Send feedback](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/issues/new?template=alpha-feedback.md) &nbsp; · &nbsp; [Installation and downloads](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207)
+[**First headset test**](TESTING.md) &nbsp; · &nbsp; [Send feedback](https://github.com/DepthChargeVR/hulumhej-pcvr-alpha/issues/new?template=alpha-feedback.md) &nbsp; · &nbsp; [Installation and downloads](https://github.com/DepthChargeVR/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.259)
 
 ---
 

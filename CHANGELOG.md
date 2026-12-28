@@ -1,15 +1,35 @@
 # Hurlumhej changelog
 
-[Download Alpha 207 for Windows · 18+](https://github.com/mikkelstorkholm-ux/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.207) · [Install](README.md#installation) · [Report a problem](TESTING.md) · [Demos](DEMOS.md)
+[Download Alpha 259 for Windows](https://github.com/DepthChargeVR/hulumhej-pcvr-alpha/releases/tag/v0.1.0-alpha.259) · [Install](README.md#installation) · [Report a problem](TESTING.md) · [Demos](DEMOS.md)
 
 | GitHub release | Published | Changes since the previous release |
 | --- | --- | --- |
+| [Alpha 259](#alpha-259) | 28 Dec 2026 | Held previews in 3D, wrist controls, shared gallery, room and setup checks |
 | [Alpha 207](#alpha-207) | 25 Dec 2026 | 4K decoding, frame generation, multi-position playback, Warp, controller mapping |
 | [Alpha 163](#alpha-163) | 22 Dec 2026 | Native 3D edge reconstruction, SteamVR desktop, room rendering, Setup |
 | [Alpha 136 R2](#alpha-136-r2) | 21 Dec 2026 | Stash and YouTube navigation, video walls, tracking, playback and renderer changes |
 | [Alpha 1](#alpha-1) | 20 Nov 2026 | First Windows release |
 
 **How to read this log.** “Play” identifies a local development build. Several builds went into each downloadable alpha. The entries below reconstruct that work from build records, source changes, test notes and measurements. Dates are in UTC. Tests and discarded experiments are labelled separately from shipped behaviour.
+
+## Alpha 259
+
+**28 Dec 2026 · Play 208–259**
+
+### Playback and controls
+
+- **Play 229** improved playback timing, wrist controls and the way picture settings are stored. Preview controls were expanded.
+- **Play 246** separated the playback clock, the choice of video frame sent to MainCube, smart lists and controller state. Added regression checks for interrupted sessions and playback failures.
+- **Play 249** keeps pinned player shortcuts when switching between Stash and local folders. Wrist context now wakes when you look at it. An idle right pointer can rest without cancelling an active press.
+- **Play 259** limits preview depth processing to the preview you grab. Other previews stay in 2D. This leaves MainCube's 3D setting independent. Library filters, sorting and playback controls were also revised.
+
+### Rooms and installation
+
+- Full and Slim now draw from the same 14 demo sculptures, including when you connect your own Stash. Removed the separate adult gallery and the underwater human characters from the archives.
+- Rebuilt Boudoir without the adult display cases, props or art panels. Recalculated the lighting for the remaining furnishings.
+- Updated the graphics check to verify the reef, fish and rays in the public underwater room. It previously required a character shader that was no longer present.
+- Updated the Windows installer to identify the matching 259 build. Both editions still support manual installation. Full includes 249 demo clips and can also use your own Stash.
+- Kept the configuration recovery flow. If settings are damaged, use `Configure HH.cmd` and follow the reset prompt. Keep recovery files private.
 
 ## Alpha 207
 
